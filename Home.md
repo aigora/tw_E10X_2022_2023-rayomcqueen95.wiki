@@ -4,7 +4,25 @@
 ### **FUNCIONES IMPLEMENTADAS**
 - Para nuestro programa, utilizamos cuatro funciones normales (máximo, mínimo, media y total) y una función general (total global).
     - Las funciones normales se realizan después de haber elegido una cierta fuente de energía de un determinado año:
-        - **Máximo**: permite calcular el máximo de gigavatios/hora. ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/maximo.png)
+        - **Máximo**: permite calcular el máximo de gigavatios/hora.
+(Ejemplo: máximo de 2021)
+```
+float mediaInd(int numfuente, energia vector_fuente[], int x)
+{
+	int i;
+	float suma  = 0, media;
+	if(x==1) //calcula la media para 2021
+	{
+		for(i=0; i<12; i++)
+		{
+			suma = suma + vector_fuente[numfuente].gwh[i];
+			//suma los datos de enero a diciembre de 2021
+		}
+		media = suma/12;
+	}
+        return media;
+}
+```
         - **Mínimo**: calcula el mínimo de gigavatios/hora.
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
