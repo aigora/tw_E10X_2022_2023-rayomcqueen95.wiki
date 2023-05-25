@@ -31,7 +31,7 @@ char c; //declaramos una variable char para contar los saltos de línea
 			}
 		}
 ```
--Tras hallar la línea en la que se debe empezar a escanear, usamos un bucle `for` donde usar `fscanf`:
+-Tras hallar la línea en la que se debe empezar a escanear, usamos un bucle `for` donde usar `fscanf`. Este bucle empieza en la sexta línea del fichero y recorre 17 filas del fichero, guardando los datos numéricos en vectores:
 ```
 int i=0; //contador para el bucle for
 		int nfuentes = 16; //líneas con los datos con los que se va a trabajar
@@ -46,4 +46,3 @@ int i=0; //contador para el bucle for
 			&fuente[i].gwh[19], &fuente[i].gwh[20], &fuente[i].gwh[21], &fuente[i].gwh[22], &fuente[i].gwh[23]);
 		}
 ```
-Este bucle empieza en la sexta línea del fichero y recorre las 17 filas que contienen los datos que necesitamos. Escanea los datos numéricos y los guarda en vectores.
