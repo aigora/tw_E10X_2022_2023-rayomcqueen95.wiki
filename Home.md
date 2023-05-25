@@ -5,7 +5,7 @@
 - Para nuestro programa, utilizamos cuatro funciones normales (máximo, mínimo, media y total) y una función general (total global).
     - Las funciones normales se realizan después de haber elegido una cierta fuente de energía de un determinado año:
         - **Máximo**: permite calcular el máximo de gigavatios/hora.
-(Ejemplo: máximo de 2021)
+(_Ejemplo: máximo de 2021_)
 ```
 float mediaInd(int numfuente, energia vector_fuente[], int x)
 {
@@ -23,7 +23,6 @@ float mediaInd(int numfuente, energia vector_fuente[], int x)
         return media;
 }
 ```
-
         - **Mínimo**: calcula el mínimo de gigavatios/hora.
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
