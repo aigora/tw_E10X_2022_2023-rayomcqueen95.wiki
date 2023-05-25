@@ -11,19 +11,20 @@ float mediaInd(int numfuente, energia vector_fuente[], int x)
 {
 	int i;
 	float suma  = 0, media;
-	if(x==1) //calcula la media para 2021
+	if(x==1) //calcula la media para una fuente de 2021
 	{
 		for(i=0; i<12; i++)
 		{
 			suma = suma + vector_fuente[numfuente].gwh[i];
-			//suma los datos de enero a diciembre de 2021
+			//suma los datos de enero a diciembre
 		}
-		media = suma/12;
+		media = suma/12; //para obtener la media, se divide la suma entre 12 meses
 	}
-        return media;
+        return media; //devuelve la media obtenida de esa energía
 }
 ```
-        - **Mínimo**: calcula el mínimo de gigavatios/hora.
+
+        - **Mínimo**: calcula el mínimo de gigavatios/hora. (_Ejemplo: mínimo de 2022_) (**poner un ejemplo de código**)
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
         - Además, las funciones normales pueden convertirse en funciones globales si el usuario ha elegido mostrar los dos años (_se explicará más adelante_).
