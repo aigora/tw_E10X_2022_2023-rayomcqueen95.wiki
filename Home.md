@@ -23,6 +23,7 @@ float mediaInd(int numfuente, energia vector_fuente[], int x)
         return media;
 }
 ```
+
         - **Mínimo**: calcula el mínimo de gigavatios/hora.
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
