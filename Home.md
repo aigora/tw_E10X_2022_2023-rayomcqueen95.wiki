@@ -4,7 +4,7 @@
 ### **FUNCIONES IMPLEMENTADAS**
 - Para nuestro programa, utilizamos cuatro funciones normales (máximo, mínimo, media y total) y una función general (total global).
     - Las funciones normales se realizan después de haber elegido una cierta fuente de energía de un determinado año:
-        - **Máximo**: permite calcular el máximo de gigavatios/hora. (**Poner imágenes del código con sus comentarios**)
+        - **Máximo**: permite calcular el máximo de gigavatios/hora. ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/maximo.png)
         - **Mínimo**: calcula el mínimo de gigavatios/hora.
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
@@ -13,7 +13,7 @@
 
 ### **EXPLICACIÓN DEL FICHERO**
 El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. 
-![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/prueba.png)(**imagen del fichero en excel**) 
+(**imagen del fichero en excel**) 
 - En primer lugar, como las primeras líneas no son importantes para el trabajo, implementamos un bucle `while` que cuente el número de líneas en el que hay que empezar a escanear:
 ```
 char c; //declaramos una variable char para contar los saltos de línea
