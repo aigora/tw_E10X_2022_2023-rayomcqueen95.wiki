@@ -12,7 +12,8 @@
     - La función global "**Total global**" aparece después de haberse mostrado los datos de los dos años. Esta función realiza la suma de todas las fuentes de energía de un determinado año.
 
 ### **EXPLICACIÓN DEL FICHERO**
-El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. (**imagen del fichero en excel**) 
+El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. 
+![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/prueba.png)(**imagen del fichero en excel**) 
 - En primer lugar, como las primeras líneas no son importantes para el trabajo, implementamos un bucle `while` que cuente el número de líneas en el que hay que empezar a escanear:
 ```
 char c; //declaramos una variable char para contar los saltos de línea
