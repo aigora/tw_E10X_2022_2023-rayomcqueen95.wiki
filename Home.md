@@ -3,9 +3,7 @@
 - Originalmente, el programa consistiría en mostrar por pantalla los datos del fichero según el año, el mes y el tipo de energía elegido y, a partir de estos, realizar operaciones matemáticos y estadísticos mediante funciones. Sin embargo, finalmente nos decantamos por simplemente mostrar las energías de forma anual y realizar operaciones más generales.
 
 ### **EXPLICACIÓN DEL FICHERO**
-El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. Como su nombre indica, los datos y valores del fichero están separados por comas y agrupados por filas. 
-
-(https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/generacion_por_tecnologias_21_22_puntos_simplificado.csv)
+El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. Como su nombre indica, los datos y valores del fichero están separados por comas y agrupados por filas. (Puedes ver el fichero completo [aquí](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/generacion_por_tecnologias_21_22_puntos_simplificado.csv).
 
 No obstante, no todos los valores que aparecen en el fichero nos resultan útiles para nuestro proyecto, por lo que debemos seleccionar y guardar los datos que realmente nos interesan.
 1. En primer lugar, como las primeras líneas no son importantes para el trabajo, implementamos un bucle `while` que cuente el número de líneas en el que hay que empezar a escanear:
