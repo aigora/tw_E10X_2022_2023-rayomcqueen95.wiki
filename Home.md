@@ -78,4 +78,4 @@ Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran re
 
 ### **TUTORIAL**
 (**incluir vídeo**)
-![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/TUTORIAL_2.2.1.mp4)
+(https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/TUTORIAL_2.2.1.mp4)
