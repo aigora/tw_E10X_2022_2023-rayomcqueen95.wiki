@@ -3,10 +3,10 @@
 - Originalmente, el programa consistiría en mostrar por pantalla los datos del fichero según el año, el mes y el tipo de energía elegido y, a partir de estos, realizar operaciones matemáticos y estadísticos mediante funciones. Sin embargo, finalmente nos decantamos por simplemente mostrar las energías de forma anual y realizar operaciones más generales.
 
 ### **EXPLICACIÓN DEL FICHERO**
-El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. Como su nombre indica, los datos y valores del fichero están separados por comas y agrupados por filas. (Puedes ver el fichero completo [aquí](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/generacion_por_tecnologias_21_22_puntos_simplificado.csv).
+El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. Como su nombre indica, los datos y valores del fichero están separados por comas y agrupados por filas. (Puedes ver el fichero completo [aquí](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/generacion_por_tecnologias_21_22_puntos_simplificado.csv)).
 
-No obstante, no todos los valores que aparecen en el fichero nos resultan útiles para nuestro proyecto, por lo que debemos seleccionar y guardar los datos que realmente nos interesan.
-1. En primer lugar, como las primeras líneas no son importantes para el trabajo, implementamos un bucle `while` que cuente el número de líneas en el que hay que empezar a escanear:
+No obstante, no todos los datos que aparecen en el fichero nos resultan útiles para nuestro proyecto, por lo que debemos seleccionar y guardar los valores que realmente nos interesan.
+1. Como las primeras líneas no nos son relevantes, usamos un bucle ``while`` que cuente el número de líneas para tener claro dónde hay que empezar a escanear:
 ```
 char c; //declaramos una variable char para contar los saltos de línea
 		int nlineas = 0; //iniciamos el contador en 0
@@ -20,11 +20,11 @@ char c; //declaramos una variable char para contar los saltos de línea
 			if(nlineas==5)
 			{
 				break;
-				//para al final de la linea 5 para empezar a escanear en la 6
+				//Sale del bucle al llegar a la línea 5 del fichero
 			}
 		}
 ```
-- Tras hallar la línea en la que se debe empezar a escanear, usamos un bucle `for` donde usar `fscanf`. Este bucle empieza en la sexta línea del fichero y recorre 17 filas del fichero, guardando los datos numéricos en vectores:
+2. Usamos un bucle `for` que recorra desde la sexta línea del fichero hasta el final del mismo. Dentro del bucle, implementamos tres ``fscanf`` para que escanee el nombre de la fuente de energía, la coma que separa el nombre y el primer número, y otro para los valores tipo ``float``:
 ```
 int i=0; //contador para el bucle for
 		int nfuentes = 16; //líneas con los datos con los que se va a trabajar
@@ -39,10 +39,14 @@ int i=0; //contador para el bucle for
 			&fuente[i].gwh[19], &fuente[i].gwh[20], &fuente[i].gwh[21], &fuente[i].gwh[22], &fuente[i].gwh[23]);
 		}
 ```
-
-
-
-
+3. Gracias a este bucle, podemos guardar los nombres de las fuentes y de los números decimales en vectores tipo ``char`` y tipo ``float`` respectivamente, almacenados en un vector de estructuras definido al principio del trabajo.
+```
+typedef struct 
+{
+	float gwh[24];
+	char nombre[30];
+} energia;
+```
 
 ### **FUNCIONES IMPLEMENTADAS**
 Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran realizar operaciones en base a los datos del documento. Como resultado, obtuvimos cuatro funciones normales y una función general. Estas funciones se declaran mediante tres números enteros: 
