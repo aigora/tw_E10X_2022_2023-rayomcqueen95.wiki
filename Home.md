@@ -10,7 +10,8 @@
         - ``energia vector_fuente[]``: vector donde se almacenan los datos del tipo de energía.
         - ``x``: número del 0 al 2. Según el número introducido, se harán los cálculos de cierto año o de los dos años a la vez. 
     - Las funciones normales son:
-        - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. En este ejemplo, el usuario decidió hallar el máximo de 2021. Después de haber escogido la fuente de la que quiere calcular el máximo, el bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año. La función devuelve el valor ``max`` de tipo ``float``.
+        - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. Por ejemplo, si el usuario decide que quiere ver el máximo de 2021, primero debe teclear el número correspondiente a la fuente de la que quiere calcular el máximo. El bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año y el ``if`` determina el valor máximo de esa fuente. La función devuelve el valor ``max``, el cual es de tipo ``float``.
+
 ```
 float maximo(int numfuente, energia vector_fuente[], int x)
 {
@@ -31,7 +32,30 @@ float maximo(int numfuente, energia vector_fuente[], int x)
         return max; //devuelve el valor max
 }
 ```
-        - **Mínimo**: calcula el mínimo de gigavatios/hora. (_Ejemplo: mínimo de 2022_) (**poner un ejemplo de código**)
+
+        - **Mínimo**: calcula el mínimo de gigavatios por hora de un tipo de energía obtenido. Por ejemplo, si el usuario decide que quiere que se muestre por pantalla el mínimo de 2022, primero debe introducir el valor correspondiente al tipo de energía del que quiere calcular el mínimo. El bucle ``for`` recorre los datos mensuales de 2022, y el ``if`` determina el valor mínimo de esa fuente. Finalmente, la función devuelve el valor ``min``.
+
+```
+float minimo(int numfuente, energia vector_fuente[], int x)
+{
+        int i;
+	float min=vector_fuente[numfuente].gwh[0]; //declara como mínimo el primer vector
+        if(x==2) //mínimo para 2022
+	{
+		for(i=12; i<24; i++)
+		{
+			//recorre 2022 para encontrar el vector más pequeño
+			if(vector_fuente[numfuente].gwh[i] < min)
+			{
+				min = vector_fuente[numfuente].gwh[i];
+				//si un vector_fuente es más pequeño que min, este vector queda declarado como min
+			}
+		}
+	}
+        return min; //devuelve el valor min 
+}
+```
+
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
         - Además, las funciones normales pueden convertirse en funciones globales si el usuario ha elegido mostrar los dos años (_se explicará más adelante_).
