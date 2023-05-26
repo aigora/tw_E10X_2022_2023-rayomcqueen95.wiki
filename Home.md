@@ -26,17 +26,9 @@ Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran re
         ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/total_2.png)
 
     - La función global **_solamente_** se muestra en pantalla cuando el usuario ha elegido mostrar los datos de 2021 y 2022 en el mismo programa. 
-        - **Total global**: suma los datos de todas las fuentes de un mismo año. Por ejemplo: si después de haber mostrado los datos de los dos años, el usuario quiere calcular el total anual de las fuentes de 2021,
+        - **Total global**: suma los datos de todas las fuentes de un mismo año. Por ejemplo, si después de haber mostrado los datos de los dos años, el usuario quiere calcular el total anual de las fuentes de 2021: primero se iguala a cero el valor ``totalGlob``, y después en el bucle ``for`` se suman los valores de todas las fuentes de 2021. La exclusividad de esta función es que dentro del bucle usamos la función ``total`` para ahorrar líneas de código. Finalizado el bucle, la función devuelve el valor final de ``totalGlob``.
 
-
-
-
-
-
-
-
-
-
+        ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/total_global.png)
 
 ### **EXPLICACIÓN DEL FICHERO**
 El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. 
