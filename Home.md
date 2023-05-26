@@ -4,10 +4,9 @@
 
 ### **FUNCIONES IMPLEMENTADAS**
 Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran realizar operaciones en base a los datos del documento. Como resultado, obtuvimos cuatro funciones normales y una función general. Estas funciones se declaran mediante tres números enteros: 
-        * ``numfuente``: valor que hace referencia a las líneas del fichero donde se encuentran los datos que necesitamos. El usuario debe escoger un número del 1 al 16 dependiendo del tipo de energía del que quiere ver las operaciones.
-        * ``energia vector_fuente[]``: vector donde se almacenan los datos del tipo de energía.
-        * ``x``: número del 0 al 2. Según el número introducido, se harán los cálculos de cierto año o de los dos años a la vez. 
-
+        *``numfuente``: valor que hace referencia a las líneas del fichero donde se encuentran los datos que necesitamos. El usuario debe escoger un número del 1 al 16 dependiendo del tipo de energía del que quiere ver las operaciones.
+        *``energia vector_fuente[]``: vector donde se almacenan los datos del tipo de energía.
+        *``x``: número del 0 al 2. Según el número introducido, se harán los cálculos de cierto año o de los dos años a la vez. 
     - Las funciones normales aparecen en pantalla después de haber mostrado los datos de un año y habiendo elegido la fuente de energía de la que se quiere realizar los cálculos. No obstante, también pueden utilizarse como funciones globales si se muestran los datos de 2021 y 2022 (_se explicará más adelante_). Son las siguientes:
         - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. Por ejemplo, si el usuario decide que quiere ver el máximo de 2021, primero debe teclear el número correspondiente a la fuente de la que quiere calcular el máximo. El bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año y el ``if`` determina el valor máximo de esa fuente. La función devuelve el valor ``max``, el cual es de tipo ``float``.
 
