@@ -12,26 +12,8 @@
     - Las funciones normales son:
         - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. Por ejemplo, si el usuario decide que quiere ver el máximo de 2021, primero debe teclear el número correspondiente a la fuente de la que quiere calcular el máximo. El bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año y el ``if`` determina el valor máximo de esa fuente. La función devuelve el valor ``max``, el cual es de tipo ``float``.
 
-```
-float maximo(int numfuente, energia vector_fuente[], int x)
-{
-	int i;
-	float max=0; //declara un valor como 0 para determinar el máximo
-	if(x==1) //Máximo para 2021
-	{
-		for(i=0; i<12; i++)
-		{
-			if(vector_fuente[numfuente].gwh[i] > max)
-			{
-				max = vector_fuente[numfuente].gwh[i];
-				//si max es menor que vector_fuente, max queda declarado como el valor de vector_fuente
-			}
-			//recorre los 12 meses buscando el valor máximo
-		}
-	}
-        return max; //devuelve el valor max
-}
-```
+![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/maximo.png)
+
         - **Mínimo**: calcula el mínimo de gigavatios por hora de un tipo de energía obtenido. Por ejemplo, si el usuario decide que quiere que se muestre por pantalla el mínimo de 2022, primero debe introducir el valor correspondiente al tipo de energía del que quiere calcular el mínimo. El bucle ``for`` recorre los datos mensuales de 2022, y el ``if`` determina el valor mínimo de esa fuente. Finalmente, la función devuelve el valor ``min``.
 
 ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/minimo.png)
