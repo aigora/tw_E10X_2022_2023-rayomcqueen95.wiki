@@ -13,7 +13,6 @@
         - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. Por ejemplo, si el usuario decide que quiere ver el máximo de 2021, primero debe teclear el número correspondiente a la fuente de la que quiere calcular el máximo. El bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año y el ``if`` determina el valor máximo de esa fuente. La función devuelve el valor ``max``, el cual es de tipo ``float``.
 
 ```
-
 float maximo(int numfuente, energia vector_fuente[], int x)
 {
 	int i;
@@ -32,7 +31,6 @@ float maximo(int numfuente, energia vector_fuente[], int x)
 	}
         return max; //devuelve el valor max
 }
-
 ```
 
         - **Mínimo**: calcula el mínimo de gigavatios por hora de un tipo de energía obtenido. Por ejemplo, si el usuario decide que quiere que se muestre por pantalla el mínimo de 2022, primero debe introducir el valor correspondiente al tipo de energía del que quiere calcular el mínimo. El bucle ``for`` recorre los datos mensuales de 2022, y el ``if`` determina el valor mínimo de esa fuente. Finalmente, la función devuelve el valor ``min``.
