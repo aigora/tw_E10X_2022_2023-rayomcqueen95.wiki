@@ -32,31 +32,11 @@ float maximo(int numfuente, energia vector_fuente[], int x)
         return max; //devuelve el valor max
 }
 ```
-```
         - **Mínimo**: calcula el mínimo de gigavatios por hora de un tipo de energía obtenido. Por ejemplo, si el usuario decide que quiere que se muestre por pantalla el mínimo de 2022, primero debe introducir el valor correspondiente al tipo de energía del que quiere calcular el mínimo. El bucle ``for`` recorre los datos mensuales de 2022, y el ``if`` determina el valor mínimo de esa fuente. Finalmente, la función devuelve el valor ``min``.
-```
-```
-float minimo(int numfuente, energia vector_fuente[], int x)
-{
-        int i;
-	float min=vector_fuente[numfuente].gwh[0]; //declara como mínimo el primer vector
-        if(x==2) //mínimo para 2022
-	{
-		for(i=12; i<24; i++)
-		{
-			//recorre 2022 para encontrar el vector más pequeño
-			if(vector_fuente[numfuente].gwh[i] < min)
-			{
-				min = vector_fuente[numfuente].gwh[i];
-				//si un vector_fuente es más pequeño que min, este vector queda declarado como min
-			}
-		}
-	}
-        return min; //devuelve el valor min 
-}
-```
 
-        - **Media**: determina la media de gigavatios/hora.
+![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/minimo.png)
+
+        - **Media**: determina la media de gigavatios por hora de una fuente de energía elegida. Si, por ejemplo, el usuario quiere 
         - **Total**: calcula el total de gigavatios/hora producidos.
         - Además, las funciones normales pueden convertirse en funciones globales si el usuario ha elegido mostrar los dos años (_se explicará más adelante_).
     - La función global "**Total global**" aparece después de haberse mostrado los datos de los dos años. Esta función realiza la suma de todas las fuentes de energía de un determinado año.
