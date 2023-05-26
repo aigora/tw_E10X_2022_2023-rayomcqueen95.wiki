@@ -32,9 +32,9 @@ float maximo(int numfuente, energia vector_fuente[], int x)
         return max; //devuelve el valor max
 }
 ```
-
+```
         - **Mínimo**: calcula el mínimo de gigavatios por hora de un tipo de energía obtenido. Por ejemplo, si el usuario decide que quiere que se muestre por pantalla el mínimo de 2022, primero debe introducir el valor correspondiente al tipo de energía del que quiere calcular el mínimo. El bucle ``for`` recorre los datos mensuales de 2022, y el ``if`` determina el valor mínimo de esa fuente. Finalmente, la función devuelve el valor ``min``.
-
+```
 ```
 float minimo(int numfuente, energia vector_fuente[], int x)
 {
