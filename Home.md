@@ -3,23 +3,40 @@
 - Originalmente, el programa consistiría en mostrar por pantalla los datos del fichero según el año, el mes y el tipo de energía elegido y, a partir de estos, realizar operaciones matemáticos y estadísticos mediante funciones. Sin embargo, finalmente nos decantamos por simplemente mostrar las energías de forma anual y realizar operaciones más generales.
 
 ### **FUNCIONES IMPLEMENTADAS**
-- Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran realizar operaciones en base a los datos del documento. Como resultado, obtuvimos cuatro funciones normales y una función general.
-    - Las funciones normales aparecen en pantalla después de haber mostrado los datos de un año y habiendo elegido la fuente de energía de la que se quiere realizar los cálculos. 
-    - Estas funciones emplean tres números enteros: 
+Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran realizar operaciones en base a los datos del documento. Como resultado, obtuvimos cuatro funciones normales y una función general. Estas funciones se declaran mediante tres números enteros: 
         - ``numfuente``: valor que hace referencia a las líneas del fichero donde se encuentran los datos que necesitamos. El usuario debe escoger un número del 1 al 16 dependiendo del tipo de energía del que quiere ver las operaciones.
         - ``energia vector_fuente[]``: vector donde se almacenan los datos del tipo de energía.
         - ``x``: número del 0 al 2. Según el número introducido, se harán los cálculos de cierto año o de los dos años a la vez. 
-    - Las funciones normales son:
+
+    - Las funciones normales aparecen en pantalla después de haber mostrado los datos de un año y habiendo elegido la fuente de energía de la que se quiere realizar los cálculos. No obstante, también pueden utilizarse como funciones globales si se muestran los datos de 2021 y 2022 (_se explicará más adelante_). Son las siguientes:
         - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. Por ejemplo, si el usuario decide que quiere ver el máximo de 2021, primero debe teclear el número correspondiente a la fuente de la que quiere calcular el máximo. El bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año y el ``if`` determina el valor máximo de esa fuente. La función devuelve el valor ``max``, el cual es de tipo ``float``.
+
         ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/maximo.png)
+
         - **Mínimo**: calcula el mínimo de gigavatios por hora de un tipo de energía obtenido. Por ejemplo, si el usuario decide que quiere que se muestre por pantalla el mínimo de 2022, primero debe introducir el valor correspondiente al tipo de energía del que quiere calcular el mínimo. El bucle ``for`` recorre los datos mensuales de 2022, y el ``if`` determina el valor mínimo de esa fuente. Finalmente, la función devuelve el valor ``min``.
 
        ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/minimo.png)
 
-        - **Media**: determina la media de gigavatios por hora de una fuente de energía elegida. Si, por ejemplo, el usuario quiere 
-        - **Total**: calcula el total de gigavatios/hora producidos.
-        - Además, las funciones normales pueden convertirse en funciones globales si el usuario ha elegido mostrar los dos años (_se explicará más adelante_).
-    - La función global "**Total global**" aparece después de haberse mostrado los datos de los dos años. Esta función realiza la suma de todas las fuentes de energía de un determinado año.
+        - **Media**: determina la media de gigavatios por hora de una fuente de energía elegida. Si, por ejemplo, el usuario quiere calcular la media de una fuente de 2021, primero debe introducir la fuente de la que quiere calcular la media. Dentro de la función, primero declara el valor ``suma`` como cero. Después, el bucle ``for`` recorre uno a uno los meses de 2021, sumando los vectores. Cuando el bucle termina, se calcula la media dividiendo la suma entre los 12 meses del año. La función devuelve el valor ``media``.
+
+        ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/media.png)
+
+        - **Total**: calcula el total de gigavatios por hora producidos de una fuente de energía. Si, por ejemplo, el usuario quiere calcular el total de una fuente entre los dos años, primero tiene que decir la fuente de la que quiere calcular el total. En la función, primero iguala ``suma`` a cero, y después, en el bucle ``for``, recorre uno a uno los dos años, sumando los valores mensuales de la fuente seleccionada. Al terminar el bucle, la función devuelve el valor ``suma`` obtenido.
+
+        ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/total_2.png)
+
+    - La función global **_solamente_** se muestra en pantalla cuando el usuario ha elegido mostrar los datos de 2021 y 2022 en el mismo programa. 
+        - **Total global**: suma los datos de todas las fuentes de un mismo año. Por ejemplo: si después de haber mostrado los datos de los dos años, el usuario quiere calcular el total anual de las fuentes de 2021,
+
+
+
+
+
+
+
+
+
+
 
 ### **EXPLICACIÓN DEL FICHERO**
 El documento utilizado en el proyecto es un archivo .csv (_Comma Separated Values_) en el cual se recogen los datos de la producción de energía de España en gigavatios por hora entre los años 2021 y 2022. 
@@ -42,7 +59,7 @@ char c; //declaramos una variable char para contar los saltos de línea
 			}
 		}
 ```
--Tras hallar la línea en la que se debe empezar a escanear, usamos un bucle `for` donde usar `fscanf`. Este bucle empieza en la sexta línea del fichero y recorre 17 filas del fichero, guardando los datos numéricos en vectores:
+- Tras hallar la línea en la que se debe empezar a escanear, usamos un bucle `for` donde usar `fscanf`. Este bucle empieza en la sexta línea del fichero y recorre 17 filas del fichero, guardando los datos numéricos en vectores:
 ```
 int i=0; //contador para el bucle for
 		int nfuentes = 16; //líneas con los datos con los que se va a trabajar
