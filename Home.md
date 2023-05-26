@@ -1,10 +1,36 @@
 ### **CONTENIDO Y OBJETIVO DEL TRABAJO**
-- Nuestro trabajo contiene un programa informático programado en C, el cual inicialmente iba a consistir en que, a partir de un fichero.csv con diferentes datos mensuales de energías de 2021 y 2022, mostrara en pantalla esos datos según el año, el mes y el tipo de energía elegido y, a partir de esos datos, realizar operaciones matemáticos y estadísticos (_tales como el total o la moda_). No obstante, finalmente nos decantamos por simplemente mostrar las energías de todo un año y realizar operaciones más generales (_por ejemplo, el máximo de gigavatios por hora de energía eólica generados en 2021_).
+- Nuestro trabajo consiste un programa informático programado en C que contiene diferentes funciones que permiten al usuario elegir las operaciones que quiere realizar a partir de los datos de un fichero en formato excel. 
+- Originalmente, el programa consistiría en mostrar por pantalla los datos del fichero según el año, el mes y el tipo de energía elegido y, a partir de estos, realizar operaciones matemáticos y estadísticos mediante funciones. Sin embargo, finalmente nos decantamos por simplemente mostrar las energías de forma anual y realizar operaciones más generales.
 
 ### **FUNCIONES IMPLEMENTADAS**
-- Para nuestro programa, utilizamos cuatro funciones normales (máximo, mínimo, media y total) y una función general (total global).
-    - Las funciones normales se realizan después de haber elegido una cierta fuente de energía de un determinado año:
-        - **Máximo**: permite calcular el máximo de gigavatios/hora. (_Ejemplo: máximo de 2021_) (**poner un ejemplo de código**?)
+- Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran realizar operaciones en base a los datos del documento. Como resultado, obtuvimos cuatro funciones normales y una función general.
+    - Las funciones normales aparecen en pantalla después de haber mostrado los datos de un año y habiendo elegido la fuente de energía de la que se quiere realizar los cálculos. 
+    - Estas funciones emplean tres números enteros: 
+        - ``numfuente``: valor que hace referencia a las líneas del fichero donde se encuentran los datos que necesitamos. El usuario debe escoger un número del 1 al 16 dependiendo del tipo de energía del que quiere ver las operaciones.
+        - ``energia vector_fuente[]``: vector donde se almacenan los datos del tipo de energía.
+        - ``x``: número del 0 al 2. Según el número introducido, se harán los cálculos de cierto año o de los dos años a la vez. 
+    - Las funciones normales son:
+        - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. En este ejemplo, el usuario decidió hallar el máximo de 2021. Después de haber escogido la fuente de la que quiere calcular el máximo, el bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año. La función devuelve el valor ``max`` de tipo ``float``.
+```
+float maximo(int numfuente, energia vector_fuente[], int x)
+{
+	int i;
+	float max=0; //declara un valor como 0 para determinar el máximo
+	if(x==1) //Máximo para 2021
+	{
+		for(i=0; i<12; i++)
+		{
+			if(vector_fuente[numfuente].gwh[i] > max)
+			{
+				max = vector_fuente[numfuente].gwh[i];
+				//si max es menor que vector_fuente, max queda declarado como el valor de vector_fuente
+			}
+			//recorre los 12 meses buscando el valor máximo
+		}
+	}
+        return max; //devuelve el valor max
+}
+```
         - **Mínimo**: calcula el mínimo de gigavatios/hora. (_Ejemplo: mínimo de 2022_) (**poner un ejemplo de código**)
         - **Media**: determina la media de gigavatios/hora.
         - **Total**: calcula el total de gigavatios/hora producidos.
