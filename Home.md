@@ -1,5 +1,5 @@
 ### **CONTENIDO Y OBJETIVO DEL TRABAJO**
-- Nuestro trabajo consiste un programa informático programado en C que contiene diferentes funciones que permiten al usuario elegir las operaciones que quiere realizar a partir de los datos de un fichero en formato excel. 
+- Nuestro trabajo consiste en un programa informático programado en C que contiene diferentes funcionalidades que permiten al usuario elegir las operaciones (calculadas a partir de funciones) que quiere realizar a partir de los datos guardados de un fichero en formato excel. 
 - Originalmente, el programa consistiría en mostrar por pantalla los datos del fichero según el año, el mes y el tipo de energía elegido y, a partir de estos, realizar operaciones matemáticos y estadísticos mediante funciones. Sin embargo, finalmente nos decantamos por simplemente mostrar las energías de forma anual y realizar operaciones más generales.
 
 ### **EXPLICACIÓN DEL FICHERO**
@@ -54,7 +54,7 @@ Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran re
 - ``energia vector_fuente[]``: vector donde se almacenan los datos del tipo de energía.
 - ``x``: número del 0 al 2. Según el número introducido, se harán los cálculos de cierto año o de los dos años a la vez. 
 
-    - Las funciones normales aparecen en pantalla después de haber mostrado los datos de un año y habiendo elegido la fuente de energía de la que se quiere realizar los cálculos. No obstante, también pueden utilizarse como funciones globales si se muestran los datos de 2021 y 2022 (_se explicará más adelante_). Son las siguientes:
+    - Las funciones normales aparecen en pantalla después de haber mostrado los datos de un año y habiendo elegido la fuente de energía de la que se quiere realizar los cálculos. No obstante, también pueden utilizarse como funciones globales si se muestran los datos de 2021 y 2022 (_se explicará más adelante en el tutorial_). Son las siguientes:
         - **Máximo**: permite calcular el máximo de gigavatios por hora de una fuente de energía. Por ejemplo, si el usuario decide que quiere ver el máximo de 2021, primero debe teclear el número correspondiente a la fuente de la que quiere calcular el máximo. El bucle ``for`` recorre los datos referentes de la fuente seleccionada de ese mismo año y el ``if`` determina el valor máximo de esa fuente. La función devuelve el valor ``max``, el cual es de tipo ``float``.
 
         ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/maximo.png)
@@ -77,14 +77,26 @@ Para facilitarnos el trabajo, decidimos crear cinco funciones que permitieran re
         ![](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/total_global.png)
 
 ### **TUTORIAL**
-Para que al usuario le resulte más fácil el uso de nuestro programa, hemos decidido hacer un tutorial de cómo usarlo.
-(Puedes ver el vídeo-tutorial [aquí](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/TUTORIAL_2.2.1.mp4)).
+Para que al usuario le resulte más fácil, hemos decidido hacer un tutorial general en el que se puede apreciar una forma en la que se puede usar el programa.
+(Como el tutorial está escrito en base al vídeo-tutorial, (puedes verlo [aquí](https://github.com/aigora/tw_E10X_2022_2023-rayomcqueen95/blob/master/images/TUTORIAL_2.2.1.mp4)) recomendamos ver el vídeo a la vez que se lee la guía para mayor comprensión del uso del programa).
 1. Nada más iniciar el programa, aparecerán las opciones de "Mostrar datos" y "Salir". Si queremos que muestre los datos, introducimos la tecla ``a``.
-2. Tras pulsar la tecla -a-, nos preguntará de qué año queremos ver los datos. En este tutorial, queremos ver los datos de 2021, así que tecleamos ''2021`` [^1].
+2. Tras pulsar la tecla ``a``, nos preguntará de qué año queremos ver los datos. En este tutorial, queremos ver los datos de 2021, así que tecleamos ``2021``. 
 3. Al darle al ``enter``, el programa mostrará por pantalla los datos de producción de energía de 2021 ordenados según el tipo de fuente de energía. También nos preguntará las operaciones que queremos realizar a elegir entre "máximo", "mínimo", "media" y "total". En el vídeo escogemos que queremos calcular el máximo, así que pulsamos la tecla ``e``. 
 4. Tras esto, nos pregunta de qué fuente queremos realizar la operación, teniendo que elegir según la posición en la que se muestran en pantalla. En el ejemplo, introducimos el número ``16``, correspondiente a "residuos renovables".
 5. El programa muestra el máximo de gigavatios por hora de residuos renovables generados en 2021. Después, se pregunta al usuario si quiere hacer más operaciones. Si se elige "No", el programa pregunta si se quiere salir del programa o si quiere ver los datos de 2022; si se elige "Sí", se vuelven a mostrar las operaciones a elegir de 2021. En nuestro caso, como queremos seguir haciendo operaciones, pulsamos la tecla ``y``.
-6. Tras pulsar ``y``, vuelve a aparecer la opción de operaciones. En el ejemplo, como queremos ver el mínimo de energía producido de residuos renovables de 2021, primero pulsamos ``f``, e igual que en el paso 4, introducimos el número ``16``. Nos mostrará el valor mínimo deseado. 
-7. 
+6. Tras pulsar ``y``, vuelve a aparecer la opción de operaciones, apareciendo una nueva opción "no quiero hacer más operaciones" (_se explicará más adelante_). En el ejemplo, como queremos ver el mínimo de energía producido de residuos renovables de 2021, primero pulsamos ``f``, e igual que en el paso 4, introducimos el número ``16``. Nos mostrará el valor mínimo deseado. 
+7. Tras mostrar el valor mínimo, nos volverá a aparecer el menú de operaciones. Esta vez, como no queremos seguir, elegimos la opción de "no quiero hacer más operaciones", pulsando la tecla ``s``.
+8. Nos aparecerán dos opciones: "salir del programa" y "mostrar datos de 2022". En nuestro caso, pulsamos la tecla ``k`` para que nos muestre los datos de 2022.
+9. Por pantalla aparecerán los datos de producción de 2022, ordenados igual que aparece descrito en el paso 3. El programa nos da las opciones de salir ó de hacer operaciones de este mismo año. En nuestro ejemplo, pulsamos la tecla ``c`` para realizar las operaciones.
+10. Al igual que en el paso 3, nos aparecerán las opciones de "máximo", "mínimo", "media" y "total". No obstante, al haber mostrado los datos de 2022 y previamente los de 2021, ahora el programa nos da las opciones de "operaciones globales" y "total global".
+11. En el ejemplo, primero queremos ver la media de producción de residuos renovales, así que primero introducimos la letra ``g`` y después el nº ``16``. Acto seguido, nos muestra el valor medio.
+12. Tras mostrarnos la media, el programa nos pregunta si queremos hacer otra operación, dándonos a elegir entre "Sí" y "No". Si elegimos "No", el programa finaliza. En nuestro caso, pulsamos la tecla ``y`` para indicar que queremos hacer otra operación.
+13. Ahora, nos vuelven a aparecer las opciones del paso 10, aunque ahora también nos da la opción de "Salir". En el vídeo, como queremos determinar el total de producción de residuos renovables en los años, introducimos la letra ``H`` y el número ``16``. Por pantalla se muestra el total de dicha fuente en 2021 y 2022.
+14. Después de mostrarlo por pantalla, volvemos al menú de operaciones del paso 13. En el ejemplo, introducimos la letra ``x`` para calcular el total de producción de todas las fuentes de un mismo año. La siguiente opción nos permite elegir entre "total de 2021", "total de 2022" y "total de los dos años". En nuestro caso, introducimos el valor ``0`` para calcular el total global de los dos años. En la interfaz se mostrará el valor numérico del total global.
+15. Tras esto, volverá a mostrarse el menú de operaciones del paso 13. Finalmente, pulsamos la tecla ``s`` para salir del programa.
 
-[^1]: En los apartados de introducir números y letras, si el usuario introduce un valor incorrecto siempre se volverá a pedir que introduzca un carácter correcto.
+Como aclaramos al inicio del tutorial, esta es una forma general de usar el programa para que se aprecie sus distintas funcionalidades. En este caso, empezamos mostrando los datos de 2021, pero se puede hacer de forma análoga mostrando primero los datos de 2022. De la misma forma, se puede usar el programa para simplemente hacer operaciones en base a los datos mostrados de 2021 (se puede hacer igualmente para 2022).
+
+#### **NOTAS**
+1. Al ser un vídeo grande, GitHub no permite verlo desde la web, por lo que recomendamos descargar el vídeo.
+2. En los apartados de introducir números y letras, si el usuario introduce un valor incorrecto siempre se volverá a pedir que introduzca un carácter correcto.
